@@ -1,10 +1,11 @@
 Below are descriptions of three job titles I'd be focused on: 
 
-:::Data Analyst:::
+Data Analyst
+-
+* 
+
+Data Visualization Analyst
 -
 
-:::Data Visualization Analyst::: 
--
-
-:::Data Scientist::: 
+Data Scientist
 -
