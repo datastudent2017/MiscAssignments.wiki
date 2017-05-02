@@ -6,7 +6,8 @@ Data Analyst
 
 Data Visualization Analyst
 -
-* I always enjoy studying data visualizations whenever I see them. I have already seen a data visualization analyst position open in my industry, but I did not land it. I lacked D3.js knowledge, which put me out of the running. I'm hoping this course can help me brush up on these skills and land a position like this in the future. 
+* I always enjoy studying data visualizations whenever I see them. This job would be downright fun. 
+* I have already seen a data visualization analyst position open in my industry, but I did not land it. I lacked D3.js knowledge, which put me out of the running. I'm hoping this course can help me brush up on these skills and land a position like this in the future. 
 
 Data Scientist
 -
